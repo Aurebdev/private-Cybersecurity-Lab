@@ -14,12 +14,12 @@ This repository documents the progressive construction of a private cybersecurit
 ## Architecture
 - Dell Laptop: Installation of Debian 12 Workstation
 - Creation of a Virtual Machine: Installation of VirtualBox
-- Lab VMs: Installation of Kali Purple
- (Wazuh, Suricata, Wireshark, SIEM)
+- Lab VMs: Installation of Kali Purple with Wazuh SIEM
+- Analyse logs
+- Report
 
 ##  Status
 Project in active development. Documentation is updated as the lab evolves.
 
----
 
-Learning by building. Security by design.
+## Learning by building
